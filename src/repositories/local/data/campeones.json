@@ -1,0 +1,85 @@
+[
+    {
+    "id": 1,
+    "name": "Alistar",
+    "nickname": "El Minotauro",
+    "arquetipo": [2],
+    "rol": [5],
+    "sprites": {
+        "icon": "https://ddragon.leagueoflegends.com/cdn/14.18.1/img/champion/Alistar.png",
+        "splashArt": {
+            "base": {
+                "name": "Alistar",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_0.jpg"
+            },
+            "negro": {
+                "name": "Alistar Negro",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_1.jpg"
+            },
+            "cuernosLargos": {
+                "name": "Alistar Cuernos Largos",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_2.jpg"
+            },
+            "matador": {
+                "name": "Alistar Matador",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_3.jpg"
+            },
+            "elSalvaje": {
+                "name": "Alistar El Salvaje",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_4.jpg"
+            },
+            "desencadenado": {
+                "name": "Alistar Desencadenado",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_5.jpg"
+            },
+            "saqueador": {
+                "name": "Alistar Saqueador",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_6.jpg"
+            },
+            "comando": {
+                "name": "Alistar Comando",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_7.jpg"
+            },
+            "guardiaDelMundo": {
+                "name": "Alistar Guardia del Mundo",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_8.jpg"
+            },
+            "hextech": {
+                "name": "Alistar Hextech",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_9.jpg"
+            },
+            "luchador": {
+                "name": "Alistar Luchador",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_10.jpg"
+            },
+            "conquistador": {
+                "name": "Alistar Conquistador",
+                "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Alistar_20.jpg"
+            }
+            }
+        },
+    "hablidades": {
+        "P": {
+            "name": "Triunfo",
+            "description": "Alistar carga su habilidad pasiva al aturdir, inmovilizar o dañar campeones o monstruos grandes. Al alcanzar la carga máxima, Alistar cura a los aliados cercanos y a sí mismo."
+        },
+        "Q": {
+            "name": "Pulverizar",
+            "description": "Alistar golpea el suelo con fuerza, dañando y lanzando por los aires a los enemigos que se encuentren en la zona de impacto."
+        },
+        "W": {
+            "name": "Cabezazo",
+            "description": "Alistar embiste a un enemigo, infligiéndole daño y empujándolo hacia atrás."
+        },
+        "E": {
+            "name": "Pisotear",
+            "description": "Alistar pisotea repetidamente el suelo, dañando a los enemigos cercanos. Con cada pisotón a un campeón, gana una acumulación. Al llegar a la carga máxima, su siguiente ataque básico contra un campeón enemigo aturde."
+        },
+        "R": {
+            "name": "Voluntad Inquebrantable",
+            "description": "Alistar se libera de todos los efectos de control de masas e inflige menos daño físico y mágico durante un breve periodo de tiempo."
+        }
+        }
+    }
+
+]

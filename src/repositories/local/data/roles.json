@@ -1,0 +1,33 @@
+
+[
+    {
+        "id" : 1,
+        "name" : "top",
+        "icon" : "",
+        "arquetipos" : [ 1, 2, 4 ]
+    },
+    {
+        "id" : 2,
+        "name" : "jungle",
+        "icon" : "",
+        "arquetipos" : [1,2,3,4,5,6] 
+    },
+    {
+        "id" : 3,
+        "name" : "mid",
+        "icon" : "",
+        "arquetipos" : [ 3, 4 ]
+    },
+    {
+        "id" : 4,
+        "name" : "adc",
+        "icon" : "",
+        "arquetipos" : [ 4,5]
+    },
+    {
+        "id" : 5,
+        "name" : "support",
+        "icon" : "",
+        "arquetipos" : [ 2,5,6 ]
+    }
+]

@@ -1,0 +1,44 @@
+[ 
+    {
+        "id" : 1,
+        "name" : "luchador",
+        "descripcion" : "",
+        "icon" : "",
+        "roles" : [1, 2, 3]
+    },
+    {
+        "id" : 2,
+        "name" : "tanque",
+        "description" : "",
+        "icon" : "",
+        "roles" : [1,2,3,5]
+    },
+    {
+        "id" : 3,
+        "name" : "asesino",
+        "description" : "",
+        "icon" : "",
+        "roles" : [2,3]
+    },
+    {
+        "id" : 4,
+        "name" : "mago",
+        "description" : "",
+        "icon" : "",
+        "roles" : [2, 3, 5]
+    },
+    {
+        "id" : 5,
+        "name" : "tirador",
+        "description" : "",
+        "icon" : "",
+        "roles" : [2, 3, 4]
+    },
+    {
+        "id" : 6,
+        "name" : "soporte",
+        "description" : "",
+        "icon" : "",
+        "roles" : [2, 5]
+    }
+]
